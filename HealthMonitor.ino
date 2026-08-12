@@ -8,8 +8,8 @@
 #include <BlynkSimpleEsp8266.h> 
 #include <DHT.h> 
 
-char ssid[] = "IDEAZONE4G"; 
-char pass[] = "8074744190"; 
+char ssid[] = "XXXXXXXXXX"; 
+char pass[] = "XXXXXXXXXX"; 
 
 #define DHTPIN D5 
 #define DHTTYPE DHT11 
